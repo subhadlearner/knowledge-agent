@@ -1,0 +1,5 @@
+venv/
+.env
+data/raw/
+.obsidian
+__pycache__
